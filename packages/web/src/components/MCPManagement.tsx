@@ -369,7 +369,7 @@ export const MCPManagement = forwardRef<MCPManagementRef, MCPManagementProps>(({
       for (const [key, prop] of Object.entries(properties) as [string, any][]) {
         if (prop.type === 'string') {
           defaultObj[key] = prop.enum ? prop.enum[0] : '';
-        } else if (prop.type === 'number') {
+        } else if (prop.type === 'number' || prop.type === 'integer') {
           defaultObj[key] = 0;
         } else if (prop.type === 'boolean') {
           defaultObj[key] = false;
